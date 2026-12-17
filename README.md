@@ -10,7 +10,7 @@ OpenMotionIntelligence (OMI) is an initiative to address both problems. The prop
 
 ![OMI concept: hardware, integration, Movement Hub deployment choices, and independent analyses](assets/omi-overview.svg)
 
-*Target architecture. The same software and interfaces are intended to support multiple independently operated instances.* [Full-size diagram](assets/omi-overview.svg) · [Editable Graphviz source](assets/omi-overview.dot)
+*Target architecture. The same software and interfaces are intended to support multiple independently operated instances.* [Full-size diagram](assets/omi-overview.svg)
 
 ## What this makes possible
 
