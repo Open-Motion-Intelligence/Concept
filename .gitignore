@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+_private_input/
+private-review/
+scratch/
+review/
+omi-example-export/

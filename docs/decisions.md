@@ -1,0 +1,16 @@
+# Design decisions
+
+[Home](../README.md) · [Architecture](concept/architecture.md) · [Research](research/README.md)
+
+Planning decisions as of 17 December 2026. Runtime evidence below refers to individual evaluated components or synthetic work. The integrated Movement Hub is in pre-implementation.
+
+| Decision | Basis | Revisit when |
+| --- | --- | --- |
+| Serve independent hardware developers first. Treat commercial, existing open and newly built devices as equal integration paths. | A developer should be able to contribute a documented adapter without running an entire app and cloud stack. The first outreach and integration exercise will test this value. | A developer walkthrough identifies different onboarding needs or shows that an existing integration is sufficient. [Vision](concept/vision.md) |
+| Build a usable Hub with a domain backend and UI, reusing components before adding code. | Existing products cover provider ingestion, activity storage and analysis. Historical experiments describe meaningful reuse and gaps in companion-data association, semantic transfer and permission lifecycle. | A candidate provides a usable equivalent for one layer. Reserve a decision on stack and foundations, including Open Wearables, until the comparison is complete. [Infrastructure research](research/infrastructure.md) |
+| Start with accessible files and one documented independent device path. Preserve originals, native time and units. | Historical readers sometimes lost samples, units or timing information even when an import appeared to succeed. IEEE 1752.1, FIT/TCX/GPX, LSL/XDF and existing packaging each merit an evaluation against the reference case. | A documented native adapter, format or profile passes measured readback checks. [Integration profile](concept/integration-profile.md) |
+| Pilot managed and self-hosted operation with the same software. | The operator choice depends on independently managed configuration, export/restore and reauthorization. An old Solid snapshot in a historical test restored an earlier grant. | A new operator can complete an isolated restore and verify current access after the original host is removed. [Governance](concept/governance.md) |
+| Prefer one golf reference workflow if shot and independent motion data can be matched and used lawfully. | A shared impact event would exercise the device adapter, time mapping and useful joint analysis. There is no established field alignment at the selected boundary. | A field check proves source rights and a reliable common anchor. Otherwise choose a continuous-activity fallback that exercises the same one-workflow acceptance gates. [Reference workflows](research/demonstrators.md) |
+| Review and version one analysis. Keep wider AI, coaching and governed data contribution as longer-term work. | Analysis needs authorized inputs, repeatable output and documented limitations. Public or research reuse needs an explicit review, separate from ordinary use. | The workflow and participants have suitable permission, quality evidence and operating arrangements. [Analysis research](research/analysis.md) |
+
+Earlier planning centered on skiing and a narrower architecture was recommended in a later comparison of existing software. The [historical concept notes](history/README.md) explain the shift and link to the original research.

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# These are inputs and reference outputs for a byte-for-byte reproduction.
+examples/session-demo/fixtures/*.csv text eol=lf
+examples/session-demo/expected/*.json text eol=lf
+examples/session-demo/expected/originals/*.csv text eol=lf

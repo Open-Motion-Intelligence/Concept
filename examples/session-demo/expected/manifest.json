@@ -1,0 +1,34 @@
+{
+  "clock_mapping": {
+    "anchor_count": 2,
+    "association_tolerance_s": 0.05,
+    "max_anchor_residual_s": 1.609823385706477e-15,
+    "offset_s": 0.1999999999999984,
+    "scale": 1.001001001001001,
+    "uncertainty": "Not established; synthetic anchors only. Residual is not physical accuracy."
+  },
+  "originals": [
+    {
+      "path": "originals/shots.csv",
+      "sha256": "0681c5dc034fd38b8a105d69db77bbd3de83036f109246e6fbe485806ec86f88",
+      "status": "simulated"
+    },
+    {
+      "path": "originals/imu.csv",
+      "sha256": "ecda718ec5a979be274402a29b12b9a12ebd4de2cbf09e445752bdf3c58b47ac",
+      "status": "simulated"
+    },
+    {
+      "path": "originals/anchors.csv",
+      "sha256": "61df030e344e10d4bcad25017e421340b3cad0dea93e31bbe41816527968bc09",
+      "status": "simulated"
+    }
+  ],
+  "profile": "omi.example-session/0.1",
+  "result": {
+    "path": "result.json",
+    "sha256": "c3376d213a6bff5671067386dcabf239f60120adb121fbedec41c97d85f45df4"
+  },
+  "session_id": "synthetic-golf-001",
+  "visibility": "private-by-default (illustrative metadata only)"
+}

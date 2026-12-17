@@ -1,0 +1,12 @@
+digraph Independence {
+  graph [rankdir=TB, bgcolor="white", pad="0.15", ranksep="0.25", nodesep="0.2", ordering=out];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=12, color="#7E9AA1", fillcolor="#F0F6F7", fontcolor="#173B45", margin="0.18,0.10"];
+  edge [color="#63828A", arrowsize=0.65];
+  source [label="1. Combine compatible sources\nCommercial · existing open · new or self-built"];
+  integration [label="Documented device integrations", fillcolor="#DDF0ED"];
+  operator [label="2. Choose an operator\nManaged · organization · personal self-hosting"];
+  access [label="Authorized access and export", fillcolor="#DDF0ED"];
+  method [label="3. Choose methods\nIndependent algorithms · research · future AI"];
+  result [label="Portable results for review, apps and research", fillcolor="#DDF0ED"];
+  source -> integration -> operator -> access -> method -> result;
+}

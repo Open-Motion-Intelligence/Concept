@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OMI synthetic example session (not a production profile)",
+  "type": "object",
+  "required": ["profile", "session_id", "visibility", "originals", "clock_mapping", "result"],
+  "additionalProperties": false,
+  "properties": {
+    "profile": {"const": "omi.example-session/0.1"},
+    "session_id": {"type": "string", "minLength": 1},
+    "visibility": {"type": "string"},
+    "originals": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"allOf": [{"$ref": "#/$defs/digestRecord"}, {"required": ["status"], "properties": {"status": {"const": "simulated"}}}]}},
+    "clock_mapping": {"type": "object", "required": ["scale", "offset_s", "max_anchor_residual_s", "anchor_count", "association_tolerance_s", "uncertainty"], "properties": {"scale": {"type": "number", "exclusiveMinimum": 0}, "offset_s": {"type": "number"}, "max_anchor_residual_s": {"type": "number", "minimum": 0}, "anchor_count": {"type": "integer", "minimum": 2}, "association_tolerance_s": {"type": "number", "exclusiveMinimum": 0}, "uncertainty": {"type": "string"}}},
+    "result": {"$ref": "#/$defs/digestRecord"}
+  },
+  "$defs": {"digestRecord": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}}}
+}

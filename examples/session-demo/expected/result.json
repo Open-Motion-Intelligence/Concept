@@ -1,0 +1,45 @@
+{
+  "input_digests": {
+    "originals/anchors.csv": "61df030e344e10d4bcad25017e421340b3cad0dea93e31bbe41816527968bc09",
+    "originals/imu.csv": "ecda718ec5a979be274402a29b12b9a12ebd4de2cbf09e445752bdf3c58b47ac",
+    "originals/shots.csv": "0681c5dc034fd38b8a105d69db77bbd3de83036f109246e6fbe485806ec86f88"
+  },
+  "matches": [
+    {
+      "angular_speed_rad_s": 12.0,
+      "ball_speed_m_s": 45.0,
+      "match_delta_s": 0.001801802,
+      "motion_event_id": "a",
+      "motion_native_s": 1.8,
+      "motion_reference_s": 2.001801802,
+      "shot_id": "s1"
+    },
+    {
+      "angular_speed_rad_s": 14.0,
+      "ball_speed_m_s": 48.0,
+      "match_delta_s": 0.001801802,
+      "motion_event_id": "b",
+      "motion_native_s": 4.797,
+      "motion_reference_s": 5.001801802,
+      "shot_id": "s2"
+    },
+    {
+      "angular_speed_rad_s": 13.0,
+      "ball_speed_m_s": 47.0,
+      "match_delta_s": 0.001801802,
+      "motion_event_id": "c",
+      "motion_native_s": 7.794,
+      "motion_reference_s": 8.001801802,
+      "shot_id": "s3"
+    }
+  ],
+  "method": "synthetic-event-association/0.1",
+  "status": "derived",
+  "units": {
+    "angular_speed_rad_s": "rad/s",
+    "ball_speed_m_s": "m/s",
+    "match_delta_s": "s",
+    "motion_native_s": "s",
+    "motion_reference_s": "s"
+  }
+}
